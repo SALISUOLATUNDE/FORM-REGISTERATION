@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+      <script src="https://kit.fontawesome.com/b553d32085.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="form-contain">
+        <!-- <div class="form-content"> -->
+            <div class="nav-contain">
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap" style="color: #ffff;"></i>
+                    <button class="but">REGISTERATION</button>
+                </div>
+                <div>
+                    <h1>Student Registration</h1>
+                    <p>Please complete the form below with your correct information.</p>
+                </div>
+            </div>
+            <form class="form-main">
+                <h2>Personal Information</h2>
+                <label for="Surname">Surname:</label>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <label for="First Name">First Name:</label>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <label for="Last Name">Last Name:</label>
+                <input type="text" name="name" placeholder="Full Name" required>
+                <h2>Additional Information</h2>
+                <label for="Gender">Gender:</label>
+                    <select name="Gender" id="Gender">
+                    <option value="select">select</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+                <label for="religion">Religion:</label>
+                <select name="select" id="selection">
+                    <option value="select">select</option>
+                    <option value="Islam">Islam</option>
+                    <option value="christian">Christianity</option>
+                    <option value="trad">Traditional</option>
+                    <option value="other">Others</option>
+                </select>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="text" name="course" placeholder="Enter Course of Study" required>
+                <button class="but2">Submit Registration</button>
+                <p class="foot">please ensure all information is correct before submitting</p>
+            </form>
+            <p class="foot">© Student Registration portal</p>
+        <!-- </div> -->
+    </div>
+    <script src="form.js"></script>
+</body>
+</html>
