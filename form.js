@@ -56,7 +56,7 @@ deleteButton.addEventListener("click", function (event) {
     const listItems = document.querySelectorAll("li");
     if (event.target.classList.contains("delete-button")) {
         const listItem = event.target.parentElement;
-        console.log(`Delete button clicked for: ${listItem.textContent}`);
+        alert(`Deleted Succesfully`);
         event.target.parentElement.remove();
     }
 });
